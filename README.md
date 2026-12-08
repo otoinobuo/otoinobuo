@@ -40,7 +40,7 @@ All results and their status: [ba-cybersecurity.com/research](https://ba-cyberse
 
 | | |
 |---|---|
-| [Cyber Defense Observatory](https://ba-cybersecurity.com/) | Daily radars built from public sources: breaches disclosed in Japan and the US, ransomware, WAF rule updates, PHP2Shell, web infrastructure. Data archive: [ba-radar-data](https://github.com/otoinobuo/ba-radar-data) (CC BY 4.0) |
+| [Cyber Defense Observatory](https://ba-cybersecurity.com/) | Daily radars built from public sources: breaches disclosed in Japan and the US, ransomware, exploited vulnerabilities and how quickly Japanese alerts follow them, WAF rule updates, PHP2Shell, web infrastructure. Data archive: [ba-radar-data](https://github.com/otoinobuo/ba-radar-data) (CC BY 4.0) |
 | [What an AWS WAF log can and cannot tell you](https://ba-cybersecurity.com/writing/aws-waf-logs) | Article |
 | [Exposed endpoint? Assess it. Don't scope it out.](https://ba-cybersecurity.com/writing/assess-dont-scope-out) | Article |
 | [PHP's two critical RCEs (CVE-2026-109618, CVE-2026-109619)](https://ba-cybersecurity.com/writing/php-rce-cve-2026-109618) | What a WAF can and cannot do |
