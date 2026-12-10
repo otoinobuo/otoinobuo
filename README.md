@@ -33,6 +33,7 @@ All results and their status: [ba-cybersecurity.com/research](https://ba-cyberse
 | [What the Inbox Remembers: Receiver-Side Longitudinal Measurement of Email Authentication and Inbound TLS, 2005–2026](https://ssrn.com/abstract=7552629) | Preprint, SSRN, October 2026 |
 | [Hidden to Whom? Invisible Text in Ordinary HTML Email and the Rules Against It](https://doi.org/10.21203/rs.3.rs-11230329/v1) | Preprint, Research Square, November 2026 |
 | [How Often Do Spam Filters' Hidden-Text Rules Flag Current Benign HTML Email?](https://ba-cybersecurity.com/research/hidden-text-benign-email/) | Talk, IEICE Technical Committee on Internet Architecture (IA), 3 December 2026 |
+| [What Ransomware Encrypted and What It Could Not: Asset-Level Evidence from 158 Publicly Documented Incidents](https://ba-cybersecurity.com/research/ransomware-encryption-reach/) | Technical report, December 2026. [Data and code](https://github.com/otoinobuo/ransomware-encryption-reach) |
 | [Japanese municipal websites: hosting and RPKI](https://ba-cybersecurity.com/research/jp-municipal-hosting-rpki/) | Dataset, Zenodo, doi:10.5281/zenodo.23692415 |
 | [RFC 10070 client-authentication audience: five open-source OAuth servers](https://ba-cybersecurity.com/research/rfc10070-audience-conformance/) | Conformance note, November 2026: all five still accept the token-endpoint URL that RFC 10070 forbids. Not a vulnerability. [Code](https://github.com/otoinobuo/rfc10070-aud-conformance) |
 
